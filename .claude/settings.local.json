@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import uuid; print\\(uuid.uuid4\\(\\).hex[:16]\\)\")",
+      "Bash(python verify_monitor.py)",
+      "Bash(pip install *)",
+      "Bash(PYTHONPATH=. python -c \"from bisheng.telemetry.monitor_callback import AgentMonitorCallback; print\\('import ok'\\)\")",
+      "Bash(pip show *)"
+    ]
+  }
+}
